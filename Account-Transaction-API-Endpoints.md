@@ -1,8 +1,6 @@
-# Current Account API Endpoints
+# Route: API/Transactions/GetTransactionHistory
 
-## Route: API/Transactions/GetTransactionHistory
-
-### POST:
+## POST:
 
 ### HTTP REQUIREMENTS:
 * int INPUT_AuthToken
