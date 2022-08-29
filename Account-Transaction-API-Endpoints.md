@@ -1,6 +1,6 @@
 # Route: API/Transactions/GetTransactionHistory
 
-## POST:
+## GET:
 
 ### HTTP REQUIREMENTS:
 * int INPUT_AuthToken
