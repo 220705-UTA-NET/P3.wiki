@@ -4,7 +4,6 @@
 
 ### HTTP REQUIREMENTS:
 * int: INPUT_AuthToken
-[FromBody]
 * int: INPUT_AccountNumber
 
 ### RETURN DATA:
