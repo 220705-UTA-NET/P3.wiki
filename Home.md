@@ -21,3 +21,11 @@ Team Gold was in charge of Creating a Budget Calculator.
 ## Our ScrumWizard
 
 Johnathan De La Cruz was nice enough to take on the stress and responsibility of leading the batch through this final challenge. Having fought the Balrogs of Github, the Deamons of CORS, and the Hordes that are Identity Server he lead us across the finish line and we presented our project. 
+
+## Trials and Triumphs
+
+### Identity Server
+This one stumped our teams for a while, eventually moving to use Auth0 for Authentication and Authorization. 
+
+### Github
+Much was learned tackling this beast. Many lessons were learned including the value of Naming Conventions, Project Merging strategies, the advantages of having a strategy for Stitching code together.  
