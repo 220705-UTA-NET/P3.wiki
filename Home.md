@@ -35,4 +35,6 @@ Clear communication is essential to a large project. When communication starts t
 
 ## Visions of the Future
 
-We had many features that we would have loved to have fully implemented but unforeseen blockers pushed those tasks to the background, However, we were successful at implementing a live chat box, A login and authentication system, a budgeting function that alerts the user as they get close to their limit, and User Profiles with multiple accounts. Some future goals we would have for the project include, Sending/Receiving Money between different users, 
+We had many features that we would have loved to have fully implemented but unforeseen blockers pushed those tasks to the background, However, we were successful at implementing a live chat box, A login and authentication system, a budgeting function that alerts the user as they get close to their limit, and User Profiles with multiple accounts. 
+
+Some future goals we would have for the project include, Sending/Receiving Money between different users, E-Mail Notifications, and a more robust notification system. 
