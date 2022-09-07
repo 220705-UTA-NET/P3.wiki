@@ -10,3 +10,5 @@
 ## Production Docker Repo
 * ASP.NET API Server: docker pull jdelacruz087/p3_server
 * Angular Front-End Server: docker pull jdelacruz087/p3_client
+
+ASP.NET Servers look for an Environment Variable named MYSQLCONNSTR_CONN, if deploying to Azure Web App, set connection string to MYSQL named CONN.
