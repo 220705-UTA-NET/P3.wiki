@@ -1,4 +1,4 @@
-# Route: API/Transactions/GetTransactionHistory
+# Route: API/Transactions/TransactionHistory
 
 ## GET:
 
@@ -17,7 +17,8 @@ DataTransferObject:
    * int: account_id 
    * DateTime: time 
    * double: amount 
-   * bool: type 
+   * string?: transaction_notes 
+   * bool: transaction_type 
    * bool: completion_status 
 
 ***
@@ -56,3 +57,5 @@ DataTransferObject:
 ### RETURN DATA
 
 * int: STATUS_Deposit
+
+
