@@ -1,1 +1,19 @@
-Welcome to the P3 wiki!
+# Misty Mountain Financial
+
+## This is the Capstone project for batch 220705-UTC-NET.
+
+Our Task was to build from the ground up a RESTful API, Angular Front-end, and SQL Database for a fictional Bank we called Misty Mountain Financial.
+
+## Meet the Teams
+
+For our task, we split into 5 teams named after the Chromatic Dragons From Dungeons & Dragons.
+
+Team Bronze was responsible for Login, User Creation, Authentication, and Password Reset. 
+
+Team Brass was in charge of setting up an active Chat Box for technical assistance.
+
+Team Bronze was in charge of displaying accounts, tracking user accounts when a user had many accounts, And selecting accounts for further actions. 
+
+Team Silver was in charge of retrieving accounts, and depositing and withdrawing money. 
+
+Team Gold was in charge of Creating a Budget Calculator. 
