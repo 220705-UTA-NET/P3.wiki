@@ -17,3 +17,7 @@ Team Bronze was in charge of displaying accounts, tracking user accounts when a 
 Team Silver was in charge of retrieving accounts, and depositing and withdrawing money. 
 
 Team Gold was in charge of Creating a Budget Calculator. 
+
+## Our ScrumWizard
+
+Johnathan De La Cruz was nice enough to take on the stress and responsibility of leading the batch through this final challenge. Having fought the Balrogs of Github, the Deamons of CORS, and the Hordes that are Identity Server he lead us across the finish line and we presented our project. 
